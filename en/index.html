@@ -331,8 +331,8 @@
           <p class="intro__lead">
             Software developer with 2.5 years of professional experience in
             Android on a project for Oysho · Inditex Group. Currently focused on
-            frontend web development with JavaScript, HTML and CSS, and
-            expanding my stack towards React and TypeScript.
+            frontend web development with JavaScript, HTML and CSS, and learning
+            React and TypeScript while studying for my DAW diploma.
           </p>
 
           <p class="intro__status">
@@ -381,7 +381,7 @@
           <div class="section__header">
             <h2 class="section__title">Projects</h2>
             <p class="section__intro">
-              A selection of web projects I have published and maintain.
+              Websites I have designed, built and published.
             </p>
           </div>
 
@@ -410,11 +410,17 @@
                 </p>
 
                 <ul class="project-card__highlights">
-                  <li>Accessible navigation and responsive design.</li>
-                  <li>Technical SEO, structured data and social metadata.</li>
                   <li>
-                    Automated validation with GitHub Actions and deployment on
-                    Vercel.
+                    Hand-written HTML, CSS and JavaScript, with no frameworks or
+                    production dependencies.
+                  </li>
+                  <li>
+                    Keyboard-accessible navigation, dark mode and an English
+                    version.
+                  </li>
+                  <li>
+                    Formatting and HTML checked automatically on every change
+                    with GitHub Actions, and deployment on Vercel.
                   </li>
                 </ul>
 
@@ -462,16 +468,20 @@
                   Professional website · Dietitian
                 </h3>
                 <p class="project-card__summary">
-                  Website for my professional work as a dietitian, designed,
-                  developed and maintained by me.
+                  Live website for my professional work as an online dietitian.
                 </p>
 
                 <ul class="project-card__highlights">
-                  <li>Responsive design and interactive components.</li>
-                  <li>Accessibility, technical SEO and asset optimisation.</li>
                   <li>
-                    Security headers and shared components for easier
-                    maintenance.
+                    Shared header and footer, loaded with JavaScript to avoid
+                    repeating code across pages.
+                  </li>
+                  <li>
+                    Keyboard-accessible testimonial carousel and FAQ section.
+                  </li>
+                  <li>
+                    Security headers configured on Vercel (CSP, HSTS and
+                    others).
                   </li>
                 </ul>
 
@@ -587,7 +597,7 @@
                   <li>HTML5</li>
                   <li>CSS3</li>
                   <li>Bootstrap</li>
-                  <li>Responsive Web Design</li>
+                  <li>Responsive web design</li>
                   <li>Web accessibility</li>
                 </ul>
               </dd>
@@ -660,13 +670,22 @@
             <h2 class="section__title">Contact</h2>
           </div>
 
-          <div class="contact__actions">
-            <a
-              href="mailto:mcuestasoto@gmail.com"
-              class="button button--primary"
+          <p class="contact__email">
+            <a class="contact__email-link" href="mailto:mcuestasoto@gmail.com"
+              >mcuestasoto@gmail.com</a
             >
-              Email
-            </a>
+            <button
+              type="button"
+              class="copy-button"
+              data-copy="mcuestasoto@gmail.com"
+              hidden
+            >
+              Copy email
+            </button>
+            <span class="copy-status" role="status" aria-live="polite"></span>
+          </p>
+
+          <div class="contact__actions">
             <a
               href="https://www.linkedin.com/in/mcuestasoto"
               target="_blank"
@@ -688,19 +707,6 @@
               <span class="visually-hidden"> (opens in a new tab)</span></a
             >
           </div>
-
-          <p class="contact__email">
-            <span>mcuestasoto@gmail.com</span>
-            <button
-              type="button"
-              class="copy-button"
-              data-copy="mcuestasoto@gmail.com"
-              hidden
-            >
-              Copy email
-            </button>
-            <span class="copy-status" role="status" aria-live="polite"></span>
-          </p>
 
           <p class="contact__location">Seville, Spain</p>
         </section>

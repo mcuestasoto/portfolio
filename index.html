@@ -149,7 +149,7 @@
           "APIs REST",
           "Git",
           "Accesibilidad web",
-          "Responsive Web Design"
+          "Diseño responsive"
         ]
       }
     </script>
@@ -338,7 +338,7 @@
             Desarrolladora de software con 2,5 años de experiencia profesional
             en Android para un proyecto de Oysho · Grupo Inditex. Actualmente
             enfocada en desarrollo frontend web con JavaScript, HTML y CSS, y
-            ampliando mi stack hacia React y TypeScript.
+            aprendiendo React y TypeScript mientras curso el ciclo de DAW.
           </p>
 
           <p class="intro__status">
@@ -392,7 +392,7 @@
           <div class="section__header">
             <h2 class="section__title">Proyectos</h2>
             <p class="section__intro">
-              Selección de proyectos web publicados y mantenidos por mí.
+              Webs que he diseñado, desarrollado y publicado.
             </p>
           </div>
 
@@ -421,13 +421,17 @@
                 </p>
 
                 <ul class="project-card__highlights">
-                  <li>Navegación accesible y diseño responsive.</li>
                   <li>
-                    SEO técnico, datos estructurados y metadatos sociales.
+                    HTML, CSS y JavaScript propios, sin frameworks ni
+                    dependencias en producción.
                   </li>
                   <li>
-                    Validación automática con GitHub Actions y despliegue en
-                    Vercel.
+                    Navegación accesible con teclado, modo oscuro y versión en
+                    inglés.
+                  </li>
+                  <li>
+                    Formato y HTML revisados automáticamente en cada cambio con
+                    GitHub Actions, y despliegue en Vercel.
                   </li>
                 </ul>
 
@@ -473,18 +477,22 @@
               <div class="project-card__body">
                 <h3 class="project-card__title">Web profesional · Dietética</h3>
                 <p class="project-card__summary">
-                  Sitio web para mi actividad profesional como dietista,
-                  diseñado, desarrollado y mantenido por mí.
+                  Web en producción para mi actividad profesional como dietista
+                  online.
                 </p>
 
                 <ul class="project-card__highlights">
-                  <li>Diseño responsive y componentes interactivos.</li>
                   <li>
-                    Accesibilidad, SEO técnico y optimización de recursos.
+                    Cabecera y pie compartidos, cargados con JavaScript para no
+                    repetir código entre páginas.
                   </li>
                   <li>
-                    Cabeceras de seguridad y componentes compartidos para
-                    facilitar el mantenimiento.
+                    Carrusel de testimonios y preguntas frecuentes accesibles
+                    con teclado.
+                  </li>
+                  <li>
+                    Cabeceras de seguridad configuradas en Vercel (CSP, HSTS y
+                    otras).
                   </li>
                 </ul>
 
@@ -603,7 +611,7 @@
                   <li>HTML5</li>
                   <li>CSS3</li>
                   <li>Bootstrap</li>
-                  <li>Responsive Web Design</li>
+                  <li>Diseño responsive</li>
                   <li>Accesibilidad web</li>
                 </ul>
               </dd>
@@ -655,6 +663,7 @@
               <div>
                 <h3>
                   Técnico Superior en Desarrollo de Aplicaciones Multiplataforma
+                  (DAM)
                 </h3>
                 <p>FESAC Formación y Estudios Sagrados Corazones</p>
               </div>
@@ -675,13 +684,22 @@
             <h2 class="section__title">Contacto</h2>
           </div>
 
-          <div class="contact__actions">
-            <a
-              href="mailto:mcuestasoto@gmail.com"
-              class="button button--primary"
+          <p class="contact__email">
+            <a class="contact__email-link" href="mailto:mcuestasoto@gmail.com"
+              >mcuestasoto@gmail.com</a
             >
-              Email
-            </a>
+            <button
+              type="button"
+              class="copy-button"
+              data-copy="mcuestasoto@gmail.com"
+              hidden
+            >
+              Copiar email
+            </button>
+            <span class="copy-status" role="status" aria-live="polite"></span>
+          </p>
+
+          <div class="contact__actions">
             <a
               href="https://www.linkedin.com/in/mcuestasoto"
               target="_blank"
@@ -707,19 +725,6 @@
               ></a
             >
           </div>
-
-          <p class="contact__email">
-            <span>mcuestasoto@gmail.com</span>
-            <button
-              type="button"
-              class="copy-button"
-              data-copy="mcuestasoto@gmail.com"
-              hidden
-            >
-              Copiar email
-            </button>
-            <span class="copy-status" role="status" aria-live="polite"></span>
-          </p>
 
           <p class="contact__location">Sevilla, España</p>
         </section>

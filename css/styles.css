@@ -767,7 +767,7 @@ strong {
 }
 
 .contact__email {
-  margin-top: var(--space-4);
+  margin-bottom: var(--space-5);
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -775,6 +775,24 @@ strong {
   color: var(--text);
   font-size: 0.94rem;
   line-height: 1.6;
+}
+
+.contact__email-link {
+  color: var(--text);
+  font-family: var(--font-heading);
+  font-size: clamp(1.15rem, 2.4vw, 1.45rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-decoration-line: underline;
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.22em;
+  text-decoration-color: var(--link-underline);
+  transition: color 160ms ease;
+}
+
+.contact__email-link:hover {
+  color: var(--primary);
+  text-decoration-color: currentColor;
 }
 
 .copy-button {
@@ -802,10 +820,6 @@ strong {
 .copy-status {
   color: var(--muted);
   font-size: 0.875rem;
-}
-
-.contact__email + .contact__location {
-  margin-top: 0;
 }
 
 .contact__location {
