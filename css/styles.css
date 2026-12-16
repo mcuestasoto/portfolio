@@ -467,6 +467,25 @@ strong {
   display: none;
 }
 
+.nowrap {
+  white-space: nowrap;
+}
+
+.intro__tagline {
+  max-width: 22ch;
+  margin-bottom: var(--space-4);
+  color: var(--text);
+  font-family: var(--font-heading);
+  font-size: clamp(1.7rem, 3.2vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+
+.intro__tagline-accent {
+  color: var(--primary);
+}
+
 .intro__lead {
   color: var(--text);
   font-size: 1.04rem;
