@@ -167,8 +167,7 @@
 
       <div class="site-controls">
         <a href="en/" class="lang-link" hreflang="en" lang="en"
-          ><span aria-hidden="true">EN</span
-          ><span class="visually-hidden">English version</span></a
+          >EN<span class="visually-hidden"> · English version</span></a
         >
         <button type="button" class="theme-toggle" aria-pressed="false" hidden>
           <svg
@@ -269,7 +268,10 @@
       <aside class="sidebar" aria-label="Perfil y navegación">
         <div class="sidebar__content">
           <div class="sidebar__identity">
-            <a href="#top" class="sidebar__name" aria-label="Volver al inicio"
+            <a
+              href="#top"
+              class="sidebar__name"
+              aria-label="Mercedes Cuesta · Volver al inicio"
               >Mercedes Cuesta</a
             >
             <p class="sidebar__role">
@@ -288,8 +290,7 @@
 
           <div class="site-controls">
             <a href="en/" class="lang-link" hreflang="en" lang="en"
-              ><span aria-hidden="true">EN</span
-              ><span class="visually-hidden">English version</span></a
+              >EN<span class="visually-hidden"> · English version</span></a
             >
             <button
               type="button"
@@ -412,13 +413,14 @@
                 src="assets/img/projects/portfolio-640.webp"
                 srcset="
                   assets/img/projects/portfolio-640.webp   640w,
+                  assets/img/projects/portfolio-960.webp   960w,
                   assets/img/projects/portfolio-1280.webp 1280w
                 "
-                sizes="(max-width: 1120px) min(100vw, 720px), 440px"
+                sizes="(max-width: 1120px) min(calc(100vw - 2.75rem), 768px), 410px"
                 width="1280"
                 height="720"
                 alt="Captura de la página de inicio del portfolio"
-                loading="lazy"
+                loading="eager"
                 decoding="async"
               />
               <div class="project-card__body">
@@ -474,13 +476,14 @@
                 src="assets/img/projects/dietetica-640.webp"
                 srcset="
                   assets/img/projects/dietetica-640.webp   640w,
+                  assets/img/projects/dietetica-960.webp   960w,
                   assets/img/projects/dietetica-1280.webp 1280w
                 "
-                sizes="(max-width: 1120px) min(100vw, 720px), 440px"
+                sizes="(max-width: 1120px) min(calc(100vw - 2.75rem), 768px), 410px"
                 width="1280"
                 height="720"
                 alt="Captura de la página de inicio de la web profesional de Dietética"
-                loading="lazy"
+                loading="eager"
                 decoding="async"
               />
               <div class="project-card__body">
