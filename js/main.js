@@ -160,3 +160,29 @@ if (mobileMenu && mobileMenuToggle) {
 
   compactNavigation.addEventListener("change", closeMenuOutsideCompactLayout);
 }
+
+const copyButtons = document.querySelectorAll(".copy-button[data-copy]");
+
+if (navigator.clipboard && window.isSecureContext) {
+  copyButtons.forEach((button) => {
+    const status = button.parentElement?.querySelector(".copy-status");
+    let resetTimer;
+
+    button.hidden = false;
+
+    button.addEventListener("click", async () => {
+      window.clearTimeout(resetTimer);
+
+      try {
+        await navigator.clipboard.writeText(button.dataset.copy);
+        if (status) status.textContent = "Email copiado";
+      } catch {
+        if (status) status.textContent = "No se ha podido copiar";
+      }
+
+      resetTimer = window.setTimeout(() => {
+        if (status) status.textContent = "";
+      }, 3000);
+    });
+  });
+}

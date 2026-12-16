@@ -472,6 +472,17 @@ strong {
   }
 }
 
+.project-card__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top left;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface-soft);
+}
+
 .project-card__body {
   display: flex;
   flex: 1;
@@ -654,6 +665,48 @@ strong {
   flex-wrap: wrap;
   align-items: center;
   gap: var(--space-3);
+}
+
+.contact__email {
+  margin-top: var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem var(--space-3);
+  color: var(--text);
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+
+.copy-button {
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--primary);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration-line: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
+  text-decoration-color: rgba(91, 91, 214, 0.38);
+  cursor: pointer;
+  transition: color 160ms ease;
+}
+
+.copy-button:hover {
+  color: var(--primary-strong);
+  text-decoration-color: currentColor;
+}
+
+.copy-status {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.contact__email + .contact__location {
+  margin-top: 0;
 }
 
 .contact__location {
@@ -953,6 +1006,7 @@ strong {
 @media (forced-colors: active) {
   .button,
   .project-card,
+  .project-card__image,
   .tag-list li {
     border-color: ButtonText;
   }
