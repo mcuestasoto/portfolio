@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/mcuestasoto/portfolio/actions/workflows/lint.yml/badge.svg)
 
-Portfolio personal desarrollado con HTML, CSS y JavaScript para presentar mi perfil como desarrolladora de software orientada a Frontend web, mi experiencia profesional y una selección de proyectos.
+Portfolio personal desarrollado con HTML, CSS y JavaScript para presentar mi perfil como desarrolladora de software orientada a Frontend y Mobile, mi experiencia profesional y una selección de proyectos.
 
 [![Open Graph del portfolio de Mercedes Cuesta](assets/img/mercedes-cuesta-open-graph.png)](https://mercedescuesta.vercel.app/)
 
