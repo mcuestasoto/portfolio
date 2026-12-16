@@ -22,6 +22,6 @@ jobs:
 
       - run: ./ci/node_modules/.bin/prettier --check "**/*.{html,css,js,json,md}"
 
-      - run: ./ci/node_modules/.bin/html-validate --config .htmlvalidate.json index.html cv.html 404.html
+      - run: ./ci/node_modules/.bin/html-validate --config .htmlvalidate.json index.html en/index.html cv.html 404.html
 
-      - run: node --check js/main.js
+      - run: node --check js/main.js && node --check js/theme.js

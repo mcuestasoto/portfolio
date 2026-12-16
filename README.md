@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/mcuestasoto/portfolio/actions/workflows/lint.yml/badge.svg)
 
-Portfolio personal desarrollado con HTML, CSS y JavaScript para presentar mi perfil como desarrolladora de software orientada a Frontend y Mobile, mi experiencia profesional y una selección de proyectos.
+Portfolio personal desarrollado con HTML, CSS y JavaScript para presentar mi perfil como desarrolladora de software orientada a Frontend web y móvil, mi experiencia profesional y una selección de proyectos.
 
 [![Open Graph del portfolio de Mercedes Cuesta](assets/img/mercedes-cuesta-open-graph.png)](https://mercedescuesta.vercel.app/)
 
@@ -33,6 +33,8 @@ Sin frameworks ni dependencias de producción. El contenido del portfolio difere
 - Experiencia en formato editorial, sin sobrecargar con cards.
 - Sistema de espaciado consistente.
 - Identidad visual tecnológica propia: base fría clara, tinta oscura y acento periwinkle/violeta, separada de la marca de Dietética.
+- Modo oscuro: sigue la preferencia del sistema y puede cambiarse con un botón; la elección se guarda en el navegador.
+- Versión en inglés en `/en/`, con selector ES | EN y enlaces `hreflang`.
 
 ## Accesibilidad
 
@@ -60,6 +62,7 @@ Sin frameworks ni dependencias de producción. El contenido del portfolio difere
 ```txt
 portfolio/
 ├── index.html
+├── en/index.html
 ├── cv.html
 ├── 404.html
 ├── README.md
@@ -71,7 +74,9 @@ portfolio/
 ├── .github/workflows/lint.yml
 ├── ci/
 ├── css/styles.css
-├── js/main.js
+├── js/
+│   ├── main.js
+│   └── theme.js
 └── assets/
     ├── cv/mercedes-cuesta-cv-es.pdf
     ├── fonts/

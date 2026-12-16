@@ -1,6 +1,21 @@
 const root = document.documentElement;
 root.classList.add("js");
 
+const isEnglish = root.lang.startsWith("en");
+const strings = isEnglish
+  ? {
+      openMenu: "Open menu",
+      closeMenu: "Close menu",
+      copied: "Email copied",
+      copyFailed: "Could not copy",
+    }
+  : {
+      openMenu: "Abrir menú",
+      closeMenu: "Cerrar menú",
+      copied: "Email copiado",
+      copyFailed: "No se ha podido copiar",
+    };
+
 const sections = Array.from(document.querySelectorAll("main section[id]"));
 const navLinks = Array.from(
   document.querySelectorAll(".nav__link, .mobile-menu__link"),
@@ -96,7 +111,7 @@ const setMobileMenuOpen = (isOpen, restoreFocus = false) => {
   mobileMenuToggle.setAttribute("aria-expanded", String(isOpen));
   mobileMenuToggle.setAttribute(
     "aria-label",
-    isOpen ? "Cerrar menú" : "Abrir menú",
+    isOpen ? strings.closeMenu : strings.openMenu,
   );
   document.body.classList.toggle("is-mobile-menu-open", isOpen);
 
@@ -175,9 +190,9 @@ if (navigator.clipboard && window.isSecureContext) {
 
       try {
         await navigator.clipboard.writeText(button.dataset.copy);
-        if (status) status.textContent = "Email copiado";
+        if (status) status.textContent = strings.copied;
       } catch {
-        if (status) status.textContent = "No se ha podido copiar";
+        if (status) status.textContent = strings.copyFailed;
       }
 
       resetTimer = window.setTimeout(() => {
@@ -186,3 +201,44 @@ if (navigator.clipboard && window.isSecureContext) {
     });
   });
 }
+
+const themeToggles = document.querySelectorAll(".theme-toggle");
+const darkScheme = window.matchMedia("(prefers-color-scheme: dark)");
+const themeColorMetas = document.querySelectorAll('meta[name="theme-color"]');
+
+const isDarkTheme = () =>
+  root.dataset.theme ? root.dataset.theme === "dark" : darkScheme.matches;
+
+const syncThemeUi = () => {
+  const dark = isDarkTheme();
+
+  themeToggles.forEach((toggle) => {
+    toggle.setAttribute("aria-pressed", String(dark));
+  });
+
+  if (root.dataset.theme) {
+    themeColorMetas.forEach((meta) => {
+      meta.setAttribute("content", dark ? "#0F1117" : "#F7F8FC");
+    });
+  }
+};
+
+themeToggles.forEach((toggle) => {
+  toggle.hidden = false;
+
+  toggle.addEventListener("click", () => {
+    const nextTheme = isDarkTheme() ? "light" : "dark";
+    root.dataset.theme = nextTheme;
+
+    try {
+      localStorage.setItem("theme", nextTheme);
+    } catch {
+      // Sin almacenamiento: el cambio dura solo esta visita.
+    }
+
+    syncThemeUi();
+  });
+});
+
+darkScheme.addEventListener("change", syncThemeUi);
+syncThemeUi();
