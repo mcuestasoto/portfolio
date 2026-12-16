@@ -471,10 +471,6 @@ strong {
   display: none;
 }
 
-.nowrap {
-  white-space: nowrap;
-}
-
 .intro__tagline {
   max-width: 22ch;
   margin-bottom: var(--space-4);
