@@ -53,7 +53,9 @@ Sin frameworks ni dependencias de producción. El contenido del portfolio difere
 - Datos estructurados JSON-LD.
 - Canonical, sitemap y `robots.txt`.
 - Fuentes variables WOFF2 autoalojadas y precargadas.
+- Capturas de proyectos en WebP con `srcset` y `sizes` ajustados al ancho real.
 - GitHub Actions con Prettier, html-validate y comprobación de sintaxis JavaScript.
+- Dependabot revisa cada mes las versiones de GitHub Actions y de las herramientas de validación.
 - Cabeceras de seguridad en Vercel.
 - Despliegue continuo desde `main`.
 
