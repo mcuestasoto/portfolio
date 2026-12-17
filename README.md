@@ -81,6 +81,7 @@ portfolio/
 │   └── theme.js
 └── assets/
     ├── cv/mercedes-cuesta-cv-es.pdf
+    ├── cv/mercedes-cuesta-cv-en.pdf
     ├── fonts/
     └── img/
 ```
