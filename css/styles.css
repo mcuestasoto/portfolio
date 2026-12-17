@@ -916,9 +916,19 @@ strong {
 
 .error-page__text {
   margin-top: var(--space-4);
-  margin-bottom: var(--space-5);
   color: var(--muted);
   line-height: 1.7;
+}
+
+.error-page__text + .error-page__text {
+  margin-top: var(--space-2);
+}
+
+.error-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
 }
 
 @media (prefers-reduced-motion: reduce) {
