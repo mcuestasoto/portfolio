@@ -814,31 +814,49 @@ strong {
   text-decoration-color: currentColor;
 }
 
-.copy-button {
+.contact__email-copy {
   min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   padding: 0;
   border: 0;
   background: transparent;
-  color: var(--primary);
-  font: inherit;
-  font-size: 0.875rem;
-  font-weight: 600;
-  text-decoration-line: underline;
-  text-decoration-thickness: 0.08em;
-  text-underline-offset: 0.2em;
-  text-decoration-color: var(--link-underline);
+  text-decoration: none;
   cursor: pointer;
-  transition: color 160ms ease;
 }
 
-.copy-button:hover {
-  color: var(--primary-strong);
+.contact__email-copy > span:first-child {
+  text-decoration-line: underline;
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.22em;
+  text-decoration-color: var(--link-underline);
+}
+
+.contact__email-copy:hover > span:first-child {
   text-decoration-color: currentColor;
 }
 
-.copy-status {
+.contact__email-copy[hidden] {
+  display: none;
+}
+
+.contact__email-icon {
+  width: 1.05rem;
+  height: 1.05rem;
+  flex-shrink: 0;
   color: var(--muted);
+  transition: color 160ms ease;
+}
+
+.contact__email-copy:hover .contact__email-icon {
+  color: var(--primary);
+}
+
+.copy-status {
+  color: var(--primary);
   font-size: 0.875rem;
+  font-weight: 600;
 }
 
 .contact__location {

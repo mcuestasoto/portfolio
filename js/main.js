@@ -176,13 +176,19 @@ if (mobileMenu && mobileMenuToggle) {
   compactNavigation.addEventListener("change", closeMenuOutsideCompactLayout);
 }
 
-const copyButtons = document.querySelectorAll(".copy-button[data-copy]");
+const copyButtons = document.querySelectorAll(
+  ".contact__email-copy[data-copy]",
+);
 
+// Con portapapeles disponible, el email se copia al hacer clic; si no, queda el enlace mailto.
 if (navigator.clipboard && window.isSecureContext) {
   copyButtons.forEach((button) => {
-    const status = button.parentElement?.querySelector(".copy-status");
+    const container = button.parentElement;
+    const mailLink = container?.querySelector("a.contact__email-link");
+    const status = container?.querySelector(".copy-status");
     let resetTimer;
 
+    if (mailLink) mailLink.hidden = true;
     button.hidden = false;
 
     button.addEventListener("click", async () => {
