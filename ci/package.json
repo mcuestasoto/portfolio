@@ -2,7 +2,7 @@
   "name": "portfolio-ci",
   "private": true,
   "devDependencies": {
-    "html-validate": "^11.16.1",
-    "prettier": "^3.9.9"
+    "html-validate": "^11.29.0",
+    "prettier": "^3.10.3"
   }
 }
